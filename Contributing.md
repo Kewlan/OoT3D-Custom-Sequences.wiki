@@ -1,4 +1,3 @@
-# How to create Custom Music for OoT3D
 * [Tools needed](#Tools-needed)
 * [First time setup](#First-time-setup)
 * [How to create a 3DS sequence](#How-to-create-a-3DS-sequence)
