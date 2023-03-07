@@ -23,7 +23,7 @@ Drums are also different. Not only are they placed different in the instrument, 
 After you know where to move it, go back to MidiEditor. There doesn't seem to be an option to select all notes of a key here, so you have to use the selection tool and mark all notes instead.  
 **Important!** If you're using the vertical move tool, know that it does move all notes _back_ one tick each time. This may affect the output result and make these notes play too early. To counter, use the horizontal tool a tiny bit to the right. When it's past where it should be, use the vertical tool again enough times to place the notes back where they should be. Another solution is to set the new note of the selection instead, in the bottom right.
 
-You can use the drum conversion helper tool on this repo to help determine which drum note on 64 is the same on 3DS! If it's invalid there is no exact equivalent, and you'll have to use another pitch that sound good instead.
+You can use the [drum conversion helper tool](https://github.com/Kewlan/OoT3D-Custom-Sequences/raw/main/Helper%20Tools/Drum-Conversion-Helper.exe) on this repo to help determine which drum note on 64 is the same on 3DS! If it's invalid there is no exact equivalent, and you'll have to use another pitch that sound good instead.
 
 ### Midi to cseq conversion
 Use midi2sseq on the midi. This will create a binary DS sequence. Next, use SequenceConvert on it to convert it to text. Rename the file extension from bsseq to cseq.
