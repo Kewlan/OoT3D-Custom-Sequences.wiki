@@ -1,11 +1,3 @@
-* [Tools needed](#Tools-needed)
-* [First time setup](#First-time-setup)
-* [How to create a 3DS sequence](#How-to-create-a-3DS-sequence)
-  * [Preparing the midi for 3DS conversion](#Preparing-the-midi-for-3DS-conversion)
-  * [Midi to cseq conversion](#Midi-to-cseq-conversion)
-  * [Editing the cseq](#Editing-the-cseq)
-  * [Creating a cmeta file](#Creating-a-cmeta-file)
-
 ## Tools needed
 [Citric Composer](https://github.com/Gota7/Citric-Composer): Can be used to view and edit the sound archive.  
 [caesar](https://github.com/kr3nshaw/caesar): Extracts and converts all instrument banks in the sound archive to soundfont files.  
@@ -30,6 +22,8 @@ As can be seen on the website, there are several empty slots. On the 3DS version
 Drums are also different. Not only are they placed different in the instrument, but they also seem to be in the reverse order of pitch. To know where to move it, at the moment the best is to use LMMS and select all notes on the key, and move and test until it sound best.  
 After you know where to move it, go back to MidiEditor. There doesn't seem to be an option to select all notes of a key here, so you have to use the selection tool and mark all notes instead.  
 **Important!** If you're using the vertical move tool, know that it does move all notes _back_ one tick each time. This may affect the output result and make these notes play too early. To counter, use the horizontal tool a tiny bit to the right. When it's past where it should be, use the vertical tool again enough times to place the notes back where they should be. Another solution is to set the new note of the selection instead, in the bottom right.
+
+You can use the drum conversion helper tool on this repo to help determine which drum note on 64 is the same on 3DS! If it's invalid there is no exact equivalent, and you'll have to use another pitch that sound good instead.
 
 ### Midi to cseq conversion
 Use midi2sseq on the midi. This will create a binary DS sequence. Next, use SequenceConvert on it to convert it to text. Rename the file extension from bsseq to cseq.
