@@ -33,4 +33,12 @@ Open the cseq in a text editor. Now, add all of the necessary labels. See the or
 When done, use SequenceConvert again to convert to `bcseq`.
 
 ### Creating a cmeta file
-This requires a hex editor, like [HxD](https://mh-nexus.de/en/hxd/). The first four bytes represent the index of the banks to be used. (At the moment only one can be used.) The next two, the 5th and the 6th, are the channel flags in _little endian_. The last one, the 7th, is the volume. Usually the volume should be between 50 and 140, so start by setting it to 80 and adjust depending on how loud it is compared to everything else in game.
+The cmeta file is a text file with various keys and values. Look at [this](https://github.com/Kewlan/OoT3D-Custom-Sequences/blob/main/Music/Mega%20Man%20Series/Mega%20Man%20%26%20Bass/MMnB%20-%20Boss%20Battle.cmeta) one to see how it can be written.
+* `banks` takes up to four numbers that indicate which banks that should be used.  
+Can be written as decimal, hexadecimal with `0x` prefix, or binary with `0b` prefix.
+* `chFlags` takes a two byte bit mask that sets which channel flags get enabled. The first bit enabled the first channel, the second bit the second channel, and so on.  
+Can be written as decimal, hexadecimal with `0x` prefix, or binary with `0b` prefix.
+* `volume` takes a single unsigned byte value that sets the volume from 0% to 200%. That is, it goes from 0 to 255, where 127 is 100%.  
+Can be written as decimal, hexadecimal with `0x` prefix, binary with `0b` prefix, _or_ in percentage from 0% to 200%.
+* `category` takes the name of a music category node that the sequence will be placed within if the categorization is set to be done automatically.  
+The name can include the exclamation mark, but doesn't have to.
